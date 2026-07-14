@@ -21,9 +21,7 @@ GRDM/
 ├── benchmark_read.py      # Read benchmark driver (secondaryPreferred)
 ├── sample-document.json   # Example document shape
 ├── requirements.txt       # Python dependencies
-├── REQUIREMENTS.md        # Full requirements and schema specification
-├── schema.docx            # Oracle source field catalog
-└── schema_image.png       # Schema diagram
+└── requirements.txt       # Python dependencies
 ```
 
 ## Prerequisites
