@@ -20,7 +20,6 @@ GRDM/
 ├── load_data.py           # Parallel bulk loader for synthetic account documents
 ├── benchmark_read.py      # Read benchmark driver (secondaryPreferred)
 ├── sample-document.json   # Example document shape
-├── requirements.txt       # Python dependencies
 └── requirements.txt       # Python dependencies
 ```
 
