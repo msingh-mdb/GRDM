@@ -1,0 +1,11 @@
+# GRDM — Python dependencies for load_data.py and benchmark_read.py
+# Python 3.10+
+#
+# Install:
+#   pip install -r requirements.txt
+
+# MongoDB driver (MongoClient, insertMany, findOne, read preferences)
+pymongo>=4.6,<5
+
+# SRV DNS resolution for mongodb+srv:// URIs (MongoDB Atlas)
+dnspython>=2.0.0,<3
